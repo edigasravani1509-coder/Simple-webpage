@@ -1,0 +1,349 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background: pink;
+}
+
+/* Navigation */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:white;
+box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.logo{
+color:#ff4d6d;
+font-size:32px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#333;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+color:#ff4d6d;
+}
+.video-section{
+    text-align: center;
+    margin: 40px 0;
+}
+
+.video-section video{
+    width: 80%;
+    max-width: 900px;
+    border-radius: 10px;
+}
+
+/* Hero */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px
+}
+
+.content{
+width:40%;
+}
+
+.content h1{
+font-size:50px;
+color:#333;
+margin-bottom:20px;
+}
+
+.content p{
+font-size:18px;
+line-height:30px;
+margin-bottom:30px;
+color:#666;
+}
+
+button{
+padding:12px 28px;
+border:none;
+background:#ff4d6d;
+color:white;
+font-size:18px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#ff2454;
+}
+
+.hero img{
+width:450px;
+}
+
+/* Flower Cards */
+
+.title{
+text-align:center;
+font-size:40px;
+margin:50px;
+color:#ff4d6d;
+}
+.flower-section{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    padding:60px 80px;
+}
+
+.flower-image{
+    flex:1;
+}
+
+.flower-image img{
+    width:400px;
+    max-width:400px;
+    border-radius:10px;
+}
+
+.flower-content{
+    flex:1;
+}
+
+.flower-content h2{
+    font-size:36px;
+    color:#ff4d6d;
+    margin-bottom:20px;
+}
+
+.flower-content p{
+    font-size:18px;
+    line-height:30px;
+    color:black;
+    margin-bottom:20px;
+}
+
+.flower-content button{
+    padding:12px 25px;
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.flower-content button:hover{
+    background:#ff2454;
+}
+
+
+.cards{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding-bottom:50px;
+}
+.flower-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 60px 80px;
+}
+
+.flower-content{
+    flex: 1;
+}
+
+.flower-content h2{
+    color: #ff4d6d;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.flower-content p{
+    font-size: 18px;
+    line-height: 30px;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.flower-image{
+    flex: 1;
+    text-align: center;
+}
+
+.flower-image img{
+    width: 400px;
+     max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.flower-content button{
+    padding: 12px 25px;
+    background: #ff4d6d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card{
+background:white;
+width:250px;
+text-align:center;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+transition:.4s;
+}
+.tulip-section{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 80px;
+    gap: 50px;
+    background-color: pink;
+}
+
+.tulip-image{
+    flex: 1;
+    text-align: center;
+}
+
+.tulip-image img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.tulip-content{
+    flex: 1;
+}
+
+.tulip-content h2{
+    font-size: 40px;
+    color: #ff4d6d;
+    margin-bottom: 20px;
+}
+
+.tulip-content p{
+    font-size: 18px;
+    color: black
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+}
+.sunflower-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    gap: 50px;
+    background-color: pink;
+}
+
+.sunflower-content {
+    flex: 1;
+}
+
+.sunflower-content h2 {
+    font-size: 40px;
+   color: #ff4d6d;
+    margin-bottom: 20px;
+}
+
+.sunflower-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: black;
+    text-align: justify;
+}
+
+.sunflower-image {
+    flex: 1;
+    text-align: center;
+}
+
+.sunflower-image img {
+    width: 280px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card h3{
+margin:15px 0;
+}
+
+.card p{
+color:#ff4d6d;
+font-size:20px;
+font-weight:bold;
+}
+
+/* About */
+
+.about{
+background:#ffeef2;
+padding:70px;
+text-align:center;
+}
+
+.about h2{
+font-size:38px;
+margin-bottom:20px;
+}
+
+.about p{
+width:70%;
+margin:auto;
+line-height:30px;
+font-size:18px;
+margin-bottom:30px;
+}
+
+/* Footer */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+footer p{
+margin-top:10px;
+}
